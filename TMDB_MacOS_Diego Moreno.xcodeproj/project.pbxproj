@@ -30,11 +30,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		2F0C16312F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "TMDB_MacOS_Diego Moreno";
-			sourceTree = "<group>";
-		};
 		2F0C163F2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "TMDB_MacOS_Diego MorenoTests";
@@ -43,6 +38,11 @@
 		2F0C16492F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "TMDB_MacOS_Diego MorenoUITests";
+			sourceTree = "<group>";
+		};
+		2F0C17132F4F53BE002ABC3C /* TMDB_MacOS_Diego Moreno */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "TMDB_MacOS_Diego Moreno";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,7 +75,7 @@
 		2F0C16262F4F50D3002ABC3C = {
 			isa = PBXGroup;
 			children = (
-				2F0C16312F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */,
+				2F0C17132F4F53BE002ABC3C /* TMDB_MacOS_Diego Moreno */,
 				2F0C163F2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests */,
 				2F0C16492F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests */,
 				2F0C16302F4F50D3002ABC3C /* Products */,
@@ -108,7 +108,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				2F0C16312F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */,
+				2F0C17132F4F53BE002ABC3C /* TMDB_MacOS_Diego Moreno */,
 			);
 			name = "TMDB_MacOS_Diego Moreno";
 			packageProductDependencies = (
