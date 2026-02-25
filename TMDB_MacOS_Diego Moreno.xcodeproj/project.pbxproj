@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		2F0C163D2F4F50D6002ABC3C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2F0C16272F4F50D3002ABC3C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2F0C162E2F4F50D3002ABC3C;
+			remoteInfo = "TMDB_MacOS_Diego Moreno";
+		};
+		2F0C16472F4F50D6002ABC3C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2F0C16272F4F50D3002ABC3C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2F0C162E2F4F50D3002ABC3C;
+			remoteInfo = "TMDB_MacOS_Diego Moreno";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2F0C162F2F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TMDB_MacOS_Diego Moreno.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F0C163C2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "TMDB_MacOS_Diego MorenoTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F0C16462F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "TMDB_MacOS_Diego MorenoUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2F0C16312F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "TMDB_MacOS_Diego Moreno";
+			sourceTree = "<group>";
+		};
+		2F0C163F2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "TMDB_MacOS_Diego MorenoTests";
+			sourceTree = "<group>";
+		};
+		2F0C16492F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "TMDB_MacOS_Diego MorenoUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2F0C162C2F4F50D3002ABC3C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F0C16392F4F50D6002ABC3C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F0C16432F4F50D6002ABC3C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2F0C16262F4F50D3002ABC3C = {
+			isa = PBXGroup;
+			children = (
+				2F0C16312F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */,
+				2F0C163F2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests */,
+				2F0C16492F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests */,
+				2F0C16302F4F50D3002ABC3C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2F0C16302F4F50D3002ABC3C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2F0C162F2F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno.app */,
+				2F0C163C2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests.xctest */,
+				2F0C16462F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2F0C162E2F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F0C16502F4F50D6002ABC3C /* Build configuration list for PBXNativeTarget "TMDB_MacOS_Diego Moreno" */;
+			buildPhases = (
+				2F0C162B2F4F50D3002ABC3C /* Sources */,
+				2F0C162C2F4F50D3002ABC3C /* Frameworks */,
+				2F0C162D2F4F50D3002ABC3C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2F0C16312F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */,
+			);
+			name = "TMDB_MacOS_Diego Moreno";
+			packageProductDependencies = (
+			);
+			productName = "TMDB_MacOS_Diego Moreno";
+			productReference = 2F0C162F2F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2F0C163B2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F0C16532F4F50D6002ABC3C /* Build configuration list for PBXNativeTarget "TMDB_MacOS_Diego MorenoTests" */;
+			buildPhases = (
+				2F0C16382F4F50D6002ABC3C /* Sources */,
+				2F0C16392F4F50D6002ABC3C /* Frameworks */,
+				2F0C163A2F4F50D6002ABC3C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2F0C163E2F4F50D6002ABC3C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2F0C163F2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests */,
+			);
+			name = "TMDB_MacOS_Diego MorenoTests";
+			packageProductDependencies = (
+			);
+			productName = "TMDB_MacOS_Diego MorenoTests";
+			productReference = 2F0C163C2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2F0C16452F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F0C16562F4F50D6002ABC3C /* Build configuration list for PBXNativeTarget "TMDB_MacOS_Diego MorenoUITests" */;
+			buildPhases = (
+				2F0C16422F4F50D6002ABC3C /* Sources */,
+				2F0C16432F4F50D6002ABC3C /* Frameworks */,
+				2F0C16442F4F50D6002ABC3C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2F0C16482F4F50D6002ABC3C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2F0C16492F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests */,
+			);
+			name = "TMDB_MacOS_Diego MorenoUITests";
+			packageProductDependencies = (
+			);
+			productName = "TMDB_MacOS_Diego MorenoUITests";
+			productReference = 2F0C16462F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2F0C16272F4F50D3002ABC3C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					2F0C162E2F4F50D3002ABC3C = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					2F0C163B2F4F50D6002ABC3C = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 2F0C162E2F4F50D3002ABC3C;
+					};
+					2F0C16452F4F50D6002ABC3C = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 2F0C162E2F4F50D3002ABC3C;
+					};
+				};
+			};
+			buildConfigurationList = 2F0C162A2F4F50D3002ABC3C /* Build configuration list for PBXProject "TMDB_MacOS_Diego Moreno" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2F0C16262F4F50D3002ABC3C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2F0C16302F4F50D3002ABC3C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2F0C162E2F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */,
+				2F0C163B2F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoTests */,
+				2F0C16452F4F50D6002ABC3C /* TMDB_MacOS_Diego MorenoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2F0C162D2F4F50D3002ABC3C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F0C163A2F4F50D6002ABC3C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F0C16442F4F50D6002ABC3C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2F0C162B2F4F50D3002ABC3C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F0C16382F4F50D6002ABC3C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F0C16422F4F50D6002ABC3C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2F0C163E2F4F50D6002ABC3C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2F0C162E2F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */;
+			targetProxy = 2F0C163D2F4F50D6002ABC3C /* PBXContainerItemProxy */;
+		};
+		2F0C16482F4F50D6002ABC3C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2F0C162E2F4F50D3002ABC3C /* TMDB_MacOS_Diego Moreno */;
+			targetProxy = 2F0C16472F4F50D6002ABC3C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2F0C164E2F4F50D6002ABC3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2F0C164F2F4F50D6002ABC3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		2F0C16512F4F50D6002ABC3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diego.TMDB-MacOS-Diego-Moreno";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2F0C16522F4F50D6002ABC3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diego.TMDB-MacOS-Diego-Moreno";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2F0C16542F4F50D6002ABC3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diego.TMDB-MacOS-Diego-MorenoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TMDB_MacOS_Diego Moreno.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TMDB_MacOS_Diego Moreno";
+			};
+			name = Debug;
+		};
+		2F0C16552F4F50D6002ABC3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diego.TMDB-MacOS-Diego-MorenoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TMDB_MacOS_Diego Moreno.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TMDB_MacOS_Diego Moreno";
+			};
+			name = Release;
+		};
+		2F0C16572F4F50D6002ABC3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diego.TMDB-MacOS-Diego-MorenoUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "TMDB_MacOS_Diego Moreno";
+			};
+			name = Debug;
+		};
+		2F0C16582F4F50D6002ABC3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diego.TMDB-MacOS-Diego-MorenoUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "TMDB_MacOS_Diego Moreno";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2F0C162A2F4F50D3002ABC3C /* Build configuration list for PBXProject "TMDB_MacOS_Diego Moreno" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F0C164E2F4F50D6002ABC3C /* Debug */,
+				2F0C164F2F4F50D6002ABC3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2F0C16502F4F50D6002ABC3C /* Build configuration list for PBXNativeTarget "TMDB_MacOS_Diego Moreno" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F0C16512F4F50D6002ABC3C /* Debug */,
+				2F0C16522F4F50D6002ABC3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2F0C16532F4F50D6002ABC3C /* Build configuration list for PBXNativeTarget "TMDB_MacOS_Diego MorenoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F0C16542F4F50D6002ABC3C /* Debug */,
+				2F0C16552F4F50D6002ABC3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2F0C16562F4F50D6002ABC3C /* Build configuration list for PBXNativeTarget "TMDB_MacOS_Diego MorenoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F0C16572F4F50D6002ABC3C /* Debug */,
+				2F0C16582F4F50D6002ABC3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2F0C16272F4F50D3002ABC3C /* Project object */;
+}
