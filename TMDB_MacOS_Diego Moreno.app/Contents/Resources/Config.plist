@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>baseURL</key>
+	<string>https://api.themoviedb.org/3/</string>
+	<key>apiKey</key>
+	<string>eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI5M2JmZTljZGY5YzE2NzNmMGQzMjc1MGQyN2MyOWFhYSIsIm5iZiI6MTc3MTg1NTQ2Ny43NjMsInN1YiI6IjY5OWM1ZTZiZGVhM2UwMjkyOTgwZjgwMiIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.WhBF-etWlJN8v8-G0p9jbmrVnWGb9d7jxbRDLfxzBkA</string>
+</dict>
+</plist>
