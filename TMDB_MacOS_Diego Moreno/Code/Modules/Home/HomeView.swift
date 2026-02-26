@@ -8,13 +8,39 @@
 import SwiftUI
 
 struct HomeView: View {
-    
-    @StateObject var vm: HomeViewModel
-    
+    @StateObject var vm = HomeViewModel()
+    @State private var selectedFilm: Result?
+
     var body: some View {
-        ScrollView {
-            ForEach(vm.popularFilms) { film in
-                homeList(film: film)
+        ZStack {
+            VStack {
+                ScrollView {
+                    LazyVStack(spacing: 15) {
+                        ForEach(vm.popularFilms) { film in
+                            Button(action: {
+                                withAnimation(.spring()) {
+                                    selectedFilm = film
+                                }
+                            }) {
+                                homeList(film: film)
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                    .padding()
+                }
+            }
+            .opacity(selectedFilm == nil ? 1 : 0)
+            
+            if let film = selectedFilm {
+                FilmView(film: film) {
+                    withAnimation(.easeIn) {
+                        selectedFilm = nil
+                    }
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(Color(NSColor.windowBackgroundColor))
+                .transition(.move(edge: .trailing))
             }
         }
         .task {
@@ -22,7 +48,6 @@ struct HomeView: View {
                 await vm.getPopularFilms()
             }
         }
-        .padding(.vertical, 0)
     }
 }
 
